@@ -1,5 +1,6 @@
 import { leiteIntegral } from "../dom/cardapio.js";
-import { centralizeCardAdicionais } from "./centralizeWindow.js";
+import { centralizeCardAdicionais } from "./centralizeWindow.js"; 
+import { avancarPedido } from "./dom/cardapio.js";
 
 function blinkMilk() {
     const leites = document.getElementsByClassName("leites");
@@ -32,7 +33,7 @@ function preventSubmit() {
         blinkMilk();
     } else {
         returnButton.style.display = "block"
-        centralizeCardAdicionais();
+        avancarPedido.addEventListener("click", preventSubmit);
     }
 }
 
