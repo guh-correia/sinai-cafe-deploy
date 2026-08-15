@@ -1,6 +1,6 @@
 import { leiteIntegral } from "../dom/cardapio.js";
 import { centralizeCardAdicionais } from "./centralizeWindow.js"; 
-import { avancarPedido } from "./dom/cardapio.js";
+import { avancarPedido } from "../dom/cardapio.js";
 
 function blinkMilk() {
     const leites = document.getElementsByClassName("leites");
