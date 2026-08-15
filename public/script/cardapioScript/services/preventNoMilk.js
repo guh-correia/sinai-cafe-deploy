@@ -34,6 +34,7 @@ function preventSubmit() {
     } else {
         returnButton.style.display = "block"
         avancarPedido.addEventListener("click", preventSubmit);
+        avancarPedido.type = "submit"
     }
 }
 
